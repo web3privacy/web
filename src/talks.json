@@ -1,5 +1,47 @@
 [
   {
+    "url": "https://www.youtube.com/watch?v=Zx6jJti_phc",
+    "title": "The State of Ethereum Privacy - Vitalik Buterin (Ethereum Foundation)",
+    "img": "https://i3.ytimg.com/vi/Zx6jJti_phc/sddefault.jpg",
+    "date": "2026-12-02T14:52:21.000Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=HaQXWRNX2aU",
+    "title": "Beyond Digital Rights - panel | Aya Miyaguchi, Faiz Naeem, Sam de Silva",
+    "img": "https://i1.ytimg.com/vi/HaQXWRNX2aU/sddefault.jpg",
+    "date": "2026-12-02T13:52:00.000Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=8vkviF4_f3c",
+    "title": "Governing for Baselines | Abhineet Nayyar, Kurt Opsahl, Aditi Shah",
+    "img": "https://i1.ytimg.com/vi/8vkviF4_f3c/sddefault.jpg",
+    "date": "2026-12-02T13:51:25.000Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=AD5Mhxra0zg",
+    "title": "Panel Who Protects Us Online?| Prasanth Sugathan, Hudson Jameson, Alexander Urbelis, Srinivas Kodali",
+    "img": "https://i2.ytimg.com/vi/AD5Mhxra0zg/sddefault.jpg",
+    "date": "2026-12-02T13:50:53.000Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=bDOqzT4yTG4",
+    "title": "Winners and Losers of the AI Race: A View From the Stack - Isha Suri",
+    "img": "https://i3.ytimg.com/vi/bDOqzT4yTG4/sddefault.jpg",
+    "date": "2026-12-02T13:50:37.000Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=nYT3jUfQ0Kc",
+    "title": "Opening Speech at Ethereum Cypherpunk Congress 3 - Mykola Siusko (Web3Privacy Now)",
+    "img": "https://i3.ytimg.com/vi/nYT3jUfQ0Kc/sddefault.jpg",
+    "date": "2026-12-02T13:50:13.000Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=_IGp4FLDT9U",
+    "title": "What Can Cypherpunks Learn from Gen Z? | Chandresh, Devisha, Kashvi & Rads",
+    "img": "https://i4.ytimg.com/vi/_IGp4FLDT9U/sddefault.jpg",
+    "date": "2026-12-02T13:49:34.000Z"
+  },
+  {
     "url": "https://www.youtube.com/watch?v=qVd4AZ2j8oY",
     "title": "Protecting the Tools That Protect our Rights - Kurt Opsahl (Filecoin)",
     "img": "https://i2.ytimg.com/vi/qVd4AZ2j8oY/sddefault.jpg",
@@ -46,47 +88,5 @@
     "title": "#decentralization as #censorshipresistance and #humanrights // #tech #crypto",
     "img": "https://i4.ytimg.com/vi/si2P5zVoScA/sddefault.jpg",
     "date": "2026-11-19T11:00:27.000Z"
-  },
-  {
-    "url": "https://www.youtube.com/shorts/FFFbdQulQ3k",
-    "title": "#activism and fighting surveillance // #crypto #tech #privacy",
-    "img": "https://i3.ytimg.com/vi/FFFbdQulQ3k/sddefault.jpg",
-    "date": "2026-11-18T11:00:36.000Z"
-  },
-  {
-    "url": "https://www.youtube.com/shorts/bkgjaVQquyk",
-    "title": "Everyday #privacy tools // #crypto #tech #crypto",
-    "img": "https://i3.ytimg.com/vi/bkgjaVQquyk/sddefault.jpg",
-    "date": "2026-11-17T11:00:20.000Z"
-  },
-  {
-    "url": "https://www.youtube.com/shorts/0KNX_JLZSbg",
-    "title": "#Crypto values vs speculation and “easy money” // #privacy #tech",
-    "img": "https://i1.ytimg.com/vi/0KNX_JLZSbg/sddefault.jpg",
-    "date": "2026-11-16T13:00:22.000Z"
-  },
-  {
-    "url": "https://www.youtube.com/shorts/XP-rt8dSz5M",
-    "title": "#privacy as a default human #right by design // #tech #crypto",
-    "img": "https://i1.ytimg.com/vi/XP-rt8dSz5M/sddefault.jpg",
-    "date": "2026-11-15T13:00:22.000Z"
-  },
-  {
-    "url": "https://www.youtube.com/shorts/jWOMmzRoYCg",
-    "title": "Vision of the future #internet : anonymous “dark forest” // #tech #privacy #crypto",
-    "img": "https://i3.ytimg.com/vi/jWOMmzRoYCg/sddefault.jpg",
-    "date": "2026-11-14T13:00:22.000Z"
-  },
-  {
-    "url": "https://www.youtube.com/shorts/FkwBymxOdiQ",
-    "title": "#crypto disconnect from users and niche culture problem // #tech #privacy",
-    "img": "https://i3.ytimg.com/vi/FkwBymxOdiQ/sddefault.jpg",
-    "date": "2026-11-14T12:00:30.000Z"
-  },
-  {
-    "url": "https://www.youtube.com/shorts/pSo5buTFrdg",
-    "title": "From #cypherpunk to neocypherpunk and lunar punk // #tech #crypto #punk",
-    "img": "https://i1.ytimg.com/vi/pSo5buTFrdg/sddefault.jpg",
-    "date": "2026-11-13T12:00:06.000Z"
   }
 ]
